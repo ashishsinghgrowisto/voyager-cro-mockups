@@ -657,8 +657,24 @@ body.mobile .plp-mbar{display:flex;left:0;right:0;max-width:none;transform:none}
 .pagination .nav-arrow{font-weight:600;text-transform:uppercase;font-size:12px;letter-spacing:.5px}
 .pagination .disabled{opacity:.4;pointer-events:none}
 #size.sizew{margin-top:48px}
+.plp-banner{width:100%;aspect-ratio:4/1;border-radius:10px;overflow:hidden;position:relative;margin:16px 0 6px;background:linear-gradient(115deg,var(--hero) 0%,var(--red) 58%,#e8843a 135%);display:flex;align-items:center}
+.plp-banner::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 50%,rgba(255,255,255,.18),transparent 42%);pointer-events:none}
+.plp-banner .pb-in{position:relative;z-index:2;padding:0 clamp(18px,5%,56px);color:#fff;max-width:660px}
+.plp-banner .pb-ey{font-size:clamp(10px,1.4vw,12px);letter-spacing:3px;text-transform:uppercase;opacity:.92;font-weight:600}
+.plp-banner .pb-h{font-size:clamp(18px,3.4vw,38px);line-height:1.06;margin:5px 0 10px;color:#fff;text-transform:uppercase}
+.plp-banner .pb-cta{display:inline-block;background:#fff;color:var(--ink);font-weight:700;font-size:clamp(11px,1.4vw,13px);letter-spacing:.5px;text-transform:uppercase;padding:10px 20px;border-radius:6px}
+.plp-banner .pb-cta:hover{background:var(--ink);color:#fff}
+@container (max-width:760px){.plp-banner{border-radius:8px;margin:12px 0 4px}.plp-banner .pb-h{margin:3px 0 7px}.plp-banner .pb-cta{padding:7px 13px}}
+@container (max-width:480px){.plp-banner .pb-ey{display:none}.plp-banner .pb-cta{display:none}}
 </style>
 <div class="wrap">
+ <div class="plp-banner" role="img" aria-label="Dog Harness Collection promotional banner">
+   <div class="pb-in">
+     <div class="pb-ey">New Season &middot; Up to 20% Off</div>
+     <div class="pb-h">Dog Harness Collection</div>
+     <a href="#" class="pb-cta">Shop Bestsellers</a>
+   </div>
+ </div>
  <div class="crumb">Home / Dog / <b>Dog Harnesses</b></div>
  <div class="plp-head">
    <div><h1>Dog Harnesses</h1><div class="count">Showing 12 of 48 products</div></div>
